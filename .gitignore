@@ -35,3 +35,25 @@ reports/*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Frontend dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Temporary backup files
+*.old
+*.old.*
+*.log
+
+# Include useful processed customer outputs
+!data/processed/customer_rfm.csv
+!data/processed/customer_segments.csv
+
+# Include trained models
+!models/*.pkl
+
+# Include project evaluation reports
+!reports/*.csv
+!reports/*.txt

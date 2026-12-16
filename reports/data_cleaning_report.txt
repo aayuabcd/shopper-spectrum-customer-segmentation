@@ -1,0 +1,22 @@
+
+SHOPPER SPECTRUM - DATA CLEANING REPORT
+
+Original records: 541909
+After duplicate removal: 536641
+After missing CustomerID removal: 401604
+After cancelled invoice removal: 392732
+After invalid quantity removal: 392732
+After invalid price removal: 392692
+
+Final cleaned records: 392692
+Records removed: 149217
+
+Unique customers: 4338
+Unique products: 3665
+Unique countries: 37
+
+Total revenue: 8887208.89
+Remaining missing CustomerID: 0
+Remaining duplicates: 0
+
+Output: data/processed/cleaned_retail.csv
